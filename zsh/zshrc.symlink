@@ -80,8 +80,6 @@ export FZF_DEFAULT_OPTS="--exact --extended --preview '[[ \$(file --mime {}) =~ 
 export FZF_CTRL_R_OPTS="--exact --extended --preview 'echo {}' --bind '?:toggle-preview' --preview-window 'right:wrap'"
 export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 
-export EDITOR=vim
-
 export RIPGREP_CONFIG_PATH="$HOME/.ripgreprc"
 
 # `iex` history
