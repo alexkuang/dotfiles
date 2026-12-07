@@ -197,6 +197,19 @@ set wildignore+=*/node_modules/**
 
 " Silly markdown
 let g:vim_markdown_folding_disabled=1
+let g:markdown_fenced_languages = [
+      \ 'bash=sh',
+      \ 'elixir',
+      \ 'html',
+      \ 'javascript',
+      \ 'json',
+      \ 'mermaid',
+      \ 'python',
+      \ 'sh',
+      \ 'sql',
+      \ 'typescript',
+      \ 'yaml'
+      \ ]
 
 " sorting all the scala imports
 let g:scala_sort_across_groups=1
